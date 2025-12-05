@@ -1,0 +1,5 @@
+{
+  "name": "FDW Digital Wallet",
+  "description": "A digital wallet and credential verification application for Foreign Domestic Workers to securely manage employment history, certificates, and share verified profiles.",
+  "requestFramePermissions": []
+}
